@@ -1,0 +1,1 @@
+print("My alarm snoozed itself into next week.")
